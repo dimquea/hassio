@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.11.2.0
+
+Built from BrickCollector 1.11.2.
+
+- **Instructions for an assembly.** "Manage the assembly" takes a file of any kind up to 10 MB
+  beside the picture. The card then shows an "Instructions" link that downloads it under its
+  own name, without a preview.
+- **Fixed:** uploads larger than 2 MB were cut off by the image's PHP defaults, so an assembly
+  picture between 2 and 4 MB never saved. The add-on now accepts uploads up to 12 MB, and a
+  refused picture says why instead of vanishing.
+
 ## 1.11.1.0
 
 Built from BrickCollector 1.11.1.
